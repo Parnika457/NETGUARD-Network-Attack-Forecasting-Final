@@ -1,0 +1,53 @@
+
+# Python environments
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+
+# Frontend dependencies
+node_modules/
+dist/
+.next/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Local databases and accounts
+*.sqlite
+*.sqlite3
+*.db
+data/chroma/
+
+# System and temporary files
+.DS_Store
+*.log
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Python environments
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+
+# Credentials and local databases
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+
+# Temporary files
+.DS_Store
+*.log
+.ipynb_checkpoints/
